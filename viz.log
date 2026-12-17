@@ -64,5 +64,3 @@ The following object is masked from ‘package:graphics’:
 
     layout
 
-Warning message:
-^GSPC contains missing values. Some functions will not work if objects contain missing values in the middle of the series. Consider using na.omit(), na.approx(), na.fill(), etc to remove or replace them. 
